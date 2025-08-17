@@ -1,0 +1,6 @@
+Java Programming,John Doe,Programming,B001,true
+Python Basics,Jane Doe,Programming,B002,true
+Data Structures,Alice Smith,Education,B003,true
+Java Programming,John Doe,Programming,B001,true
+Python Basics,Jane Doe,Programming,B002,true
+Data Structures,Alice Smith,Education,B003,true
